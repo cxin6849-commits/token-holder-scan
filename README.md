@@ -12,6 +12,8 @@ A dashboard for tracking token holder concentration and whale-tier movements acr
   分类开关：剔除团队金库、中心化交易所、DEX 池子、质押托管或无标签地址并实时重算
 - **Whale tiers** — humpback / whale / shark / dolphin / fish / shrimp tiers by share of supply, shown as tables with coverage labels
   巨鲸分层：按供应量占比划分座头鲸 / 巨鲸 / 鲨鱼 / 海豚 / 小鱼 / 虾米，表格呈现并标注覆盖完整度
+- **Whale alerts** — biggest holder balance changes between the two latest scans, ranked by size with direction and percentage
+  巨鲸异动提醒：最近两次扫描之间大户持仓变化排行，标注增减仓方向与幅度
 - **Period comparisons** — daily, weekly, monthly and quarterly changes as data accumulates
   周期对比：随数据积累呈现日 / 周 / 月 / 季变化
 
