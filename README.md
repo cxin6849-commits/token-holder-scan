@@ -19,7 +19,7 @@ A dashboard for tracking token holder concentration and whale-tier movements acr
 
 ## Assets covered · 覆盖资产
 
-SOL · ETH · and selected Solana tokens
+BTC · ETH · SOL · HYPE
 
 ## Data honesty · 数据口径
 
