@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>代币持仓扫描 · 统一入口</title>
+<title>Token Holder Scan · 代币持仓扫描</title>
 <style>
   :root{--navy:#1f3864;--gold:#ed7d31;--bg:#f4f6fa;--card:#fff;--muted:#5b6575;--line:#dde3ec}
   *{box-sizing:border-box} body{margin:0;font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:var(--bg);color:#1c2430}
@@ -33,10 +33,9 @@
 </head>
 <body>
 <header>
-  <h1>代币持仓扫描 · 统一入口</h1>
-  <p>每个代币前 1000 名持仓地址、数量与占比 · 每天自动扫描并做日/周/月/季对比 · 最近更新：2026-12-30（今日09:47自动扫描成功，四币已更新）</p>
-  <p style="margin-top:14px"><a href="https://muse.ai/library/artifacts/dai-bi-chi-cang-sao-miao" target="_blank" style="display:inline-block;background:#ed7d31;color:#fff;padding:12px 24px;border-radius:9px;font-size:16px;font-weight:700;text-decoration:none">🔍 打开新入口：直接扫描 + 分类开关</a></p>
-  <p style="font-size:13px;opacity:.85">点上面按钮进 Muse 的「代币持仓扫描」页面，「立即扫描」一点就扫，分类开关点灰即剔除重算。本页下方是数据查看，Excel 和原始 CSV 在旁边「持仓扫描数据」文件夹。</p>
+  <h1>🐋 Token Holder Scan · 代币持仓扫描</h1>
+  <p>追踪 SOL / ETH 大户持仓集中度与巨鲸异动 · 每天更新 · 最近更新：2026-12-30</p>
+  <p style="font-size:13px;opacity:.85">作者 Edison · X <a href="https://x.com/Edison_xchd" target="_blank" style="color:#ffd9a8">@Edison_xchd</a></p>
 </header>
 <main>
 <section class="card">
@@ -62,9 +61,7 @@
 <tr><td>前10名验证者</td><td>16.48%</td></tr><tr><td>前100名</td><td>48.40%</td></tr>
 <tr><td>前200名</td><td>56.50%</td></tr><tr class="hl"><td>前500名</td><td>64.04%</td></tr></table>
 <p class="note">不含未质押钱包/交易所原生SOL。账户口径（Solscan前4040）今日源站stake_values口径变化、第1名占比大降，疑非真实抛售，勿与验证者口径相加。</p>
-<div class="btns"><a class="btn primary" href="持仓扫描数据/SOL持仓扫描_2026-12-30.xlsx">打开今日 Excel</a>
-<a class="btn ghost" href="持仓扫描数据/SOL_验证者质押_2026-12-30_全674.csv">验证者CSV</a>
-<a class="btn ghost" href="持仓扫描数据/SOL_账户口径_2026-12-30_前4040.csv">账户口径CSV</a></div></section>
+</section>
 
 <section class="card"><h2>Ξ Ethereum（ETH）</h2>
 <div class="sub">Etherscan Top Accounts 前10000 · 2026-12-30 · 除Beacon口径 · 价格 $1,540.58（日 -1.22%）</div>
@@ -73,8 +70,7 @@
 <tr><td>前500名</td><td>29.14%</td></tr><tr class="hl"><td>前1000名</td><td>34.38%（日 +0.01pp）</td></tr>
 <tr><td>前10000名</td><td>48.35%</td></tr></table>
 <p class="note">第1名Beacon存款合约为累计质押存款毛额、与质押服务商重复计数，含它前1000约112.17%，不要作主数字。前100内交易所占7.88%（日 +0.01pp）。</p>
-<div class="btns"><a class="btn primary" href="持仓扫描数据/ETH持仓扫描_2026-12-30.xlsx">打开今日 Excel</a>
-<a class="btn ghost" href="持仓扫描数据/ETH_原始数据_2026-12-30_前10000.csv">原始数据 CSV</a></div></section>
+</section>
 
 <section class="card" id="private-gate">
   <h2>🔒 私人数据</h2>
@@ -100,25 +96,25 @@ function unlockPrivate(){
   <h2>变化对比（日 / 周 / 月 / 季）</h2>
   <table>
     <tr><th>周期</th><th>状态</th><th>说明</th></tr>
-    <tr><td>日变化</td><td>已出首期</td><td>2026-12-30 vs 12-29：集中度基本平稳；SOL账户口径源站异常见上。详细报告在聊天里。</td></tr>
+    <tr><td>日变化</td><td>已出首期</td><td>2026-12-30 vs 12-29：集中度基本平稳。</td></tr>
     <tr><td>周变化</td><td>积累中</td><td>满7天后（约2027-01-05）开始出周对比</td></tr>
     <tr><td>月变化</td><td>积累中</td><td>满30天后开始出月对比</td></tr>
     <tr><td>季变化</td><td>积累中</td><td>满90天后开始出季对比</td></tr>
   </table>
-  <p class="note">每天上午约9:47自动扫描 SOL、ETH：价格、持有人、前10/100/200/500/1000占比、交易所/DEX/团队分类、除团队占比、新进与退出前1000、增减仓最大地址。等不及就点上方「立即扫描」按钮，把指令发给 Muse。</p>
+  <p class="note">每天自动扫描 SOL、ETH：价格、持有人、前10/100/200/500/1000占比、交易所/DEX/团队分类、增减仓最大地址。</p>
 </section>
 
 <section class="card">
-  <h2>怎么用</h2>
+  <h2>关于本页</h2>
   <p class="note">
-    · 桌面上就两个东西：这个入口页 +「持仓扫描数据」文件夹，所有 Excel 和原始 CSV 都在文件夹里。<br>
-    · 每天上午约9点自动扫一期，新 Excel 进文件夹、入口页数字和变化区同步更新，对比报告发到聊天里。<br>
-    · 想扫新代币，把 Solscan 链接发给 Muse 即可，会按同一口径加进这里。
+    · 数据每天更新一次，对比最近两次扫描给出巨鲸异动提醒。<br>
+    · 占比 = 持仓数量 ÷ 总供应量；样本大小与覆盖口径标注在各板块内，不拿截断名单冒充全量。<br>
+    · 本页仅供数据观察，不构成投资建议。
   </p>
 </section>
 
 </main>
-<footer>数据源：Solana RPC / Stakewiz / Etherscan Top Accounts· 占比 = 持仓数量 ÷ 总供应量 · 本页由 Muse 维护</footer>
+<footer>数据源：Solana RPC / Stakewiz / Etherscan Top Accounts· 占比 = 持仓数量 ÷ 总供应量 · by Edison</footer>
 <script>
 document.querySelectorAll('.chips').forEach(function(box){
   var top=parseFloat(box.dataset.top1000), out=document.querySelector('[data-out="'+box.dataset.token+'"]');
