@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>代币持仓扫描 · 统一入口</title>
+<style>
+  :root{--navy:#1f3864;--gold:#ed7d31;--bg:#f4f6fa;--card:#fff;--muted:#5b6575;--line:#dde3ec}
+  *{box-sizing:border-box} body{margin:0;font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:var(--bg);color:#1c2430}
+  header{background:var(--navy);color:#fff;padding:28px 20px}
+  header h1{margin:0 0 6px;font-size:26px} header p{margin:0;opacity:.85;font-size:14px}
+  main{max-width:980px;margin:0 auto;padding:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:18px;box-shadow:0 2px 8px rgba(31,56,100,.06)}
+  .card h2{margin:0 0 4px;font-size:21px;color:var(--navy)}
+  .sub{color:var(--muted);font-size:13px;margin-bottom:14px;word-break:break-all}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}
+  th{background:var(--navy);color:#fff;padding:8px;text-align:right;font-weight:600}
+  th:first-child{text-align:left} td{padding:8px;border-bottom:1px solid var(--line);text-align:right}
+  td:first-child{text-align:left}
+  .hl td{background:#eaf0fa;font-weight:700}
+  .note{font-size:14px;line-height:1.7}
+  .btns{margin-top:14px;display:flex;flex-wrap:wrap;gap:10px}
+  a.btn{display:inline-block;padding:9px 16px;border-radius:9px;text-decoration:none;font-size:14px;font-weight:600}
+  a.primary{background:var(--gold);color:#fff} a.ghost{border:1px solid var(--navy);color:var(--navy)}
+  .kpis{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+  .kpi{background:#eef2f9;border-radius:10px;padding:10px 14px;min-width:130px}
+  .kpi b{display:block;font-size:18px;color:var(--navy)} .kpi span{font-size:12px;color:var(--muted)}
+  .chip{display:inline-block;padding:6px 12px;border-radius:999px;border:1px solid var(--navy);color:var(--navy);background:#eaf0fa;font-size:13px;font-weight:600;cursor:pointer;margin:0 6px 8px 0}
+  .chip.off{background:#e5e7eb;color:#9ca3af;border-color:#d1d5db;text-decoration:line-through}
+  .toggle-out{font-size:14px;background:#fff7ed;border:1px solid #fed7aa;border-radius:9px;padding:10px 12px;margin:6px 0 12px}
+  footer{color:var(--muted);font-size:13px;text-align:center;padding:10px 20px 30px;line-height:1.8}
+</style>
+</head>
+<body>
+<header>
+  <h1>代币持仓扫描 · 统一入口</h1>
+  <p>每个代币前 1000 名持仓地址、数量与占比 · 每天自动扫描并做日/周/月/季对比 · 最近更新：2026-12-30（今日09:47自动扫描成功，四币已更新）</p>
+  <p style="margin-top:14px"><a href="https://muse.ai/library/artifacts/dai-bi-chi-cang-sao-miao" target="_blank" style="display:inline-block;background:#ed7d31;color:#fff;padding:12px 24px;border-radius:9px;font-size:16px;font-weight:700;text-decoration:none">🔍 打开新入口：直接扫描 + 分类开关</a></p>
+  <p style="font-size:13px;opacity:.85">点上面按钮进 Muse 的「代币持仓扫描」页面，「立即扫描」一点就扫，分类开关点灰即剔除重算。本页下方是数据查看，Excel 和原始 CSV 在旁边「持仓扫描数据」文件夹。</p>
+</header>
+<main>
+
+<section class="card">
+  <h2>🐕 BONK（Bonk）</h2>
+  <div class="sub">Solana · Mint: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 · 2026-12-30 扫描 · 日变化：前1000 89.91%→89.90%（-0.01pp），持有人 1,019,511→1,018,785</div>
+  <div class="kpis">
+    <div class="kpi"><b>$0.000001888（日 -0.77%）</b><span>价格</span></div>
+    <div class="kpi"><b>$1.66 亿</b><span>市值</span></div>
+    <div class="kpi"><b>1,018,785</b><span>持有人</span></div>
+    <div class="kpi"><b>89.90%</b><span>前1000占比</span></div>
+  </div>
+  <table>
+    <tr><th>范围</th><th>占比</th><th>第N名门槛</th></tr>
+    <tr><td>前 10 名</td><td>40.47%</td><td>约 $200 万</td></tr>
+    <tr><td>前 100 名</td><td>76.94%</td><td>约 $19.4 万</td></tr>
+    <tr><td>前 200 名</td><td>83.58%</td><td>约 $6.1 万</td></tr>
+    <tr><td>前 500 名</td><td>88.05%</td><td>约 $1.1 万</td></tr>
+    <tr class="hl"><td>前 1000 名</td><td>89.92%</td><td>约 $5,100</td></tr>
+  </table>
+  <p class="note">解读：持有人过百万，但筹码高度集中。前 100 名里有标签的 41 个地址（交易所/托管/金库）占 31.73%，无标签 59 个占 45.21%，未知大户才是主要变量。尾部约 226 个地址持仓几乎完全相同（各约 $5,100），疑似统一分配钱包，盯它们是否同步异动。</p>
+  <div class="chips" data-token="BONK" data-top1000="89.92">
+    <span style="font-size:13px;color:var(--muted)">统计范围（点灰=除去该类重算）：</span><br>
+    <button class="chip" data-share="2.94">团队/DAO金库</button>
+    <button class="chip" data-share="25.93">中心化交易所</button>
+    <button class="chip" data-share="2.12">协议/质押/跨链</button>
+    <button class="chip" data-share="0.74">托管</button>
+    <button class="chip" data-share="45.21">无标签</button>
+  </div>
+  <div class="toggle-out" data-out="BONK">全部涵盖：前1000名占 89.92%</div>
+<table>
+    <tr><th>分类（前100名标签口径）</th><th>占比</th><th>说明</th></tr>
+    <tr><td>中心化交易所</td><td>25.93%</td><td>Binance、OKX、Kraken 等31个地址</td></tr>
+    <tr><td>团队 / DAO 金库</td><td>2.94%</td><td>BONKDao、BNKK Operations</td></tr>
+    <tr><td>协议 / 质押 / 跨链</td><td>2.12%</td><td>Wormhole、Marginfi、Stake Pool等</td></tr>
+    <tr><td>托管（Fireblocks）</td><td>0.74%</td><td>3个地址</td></tr>
+    <tr><td>无标签（前100内）</td><td>45.21%</td><td>59个地址，未知大户</td></tr>
+    <tr class="hl"><td>除去团队后，前1000占比</td><td>89.61%</td><td>分母为除团队外的供应量</td></tr>
+  </table>
+  <div class="btns">
+    <a class="btn primary" href="持仓扫描数据/BONK持仓扫描_2026-12-30.xlsx">打开今日 Excel</a>
+    <a class="btn ghost" href="持仓扫描数据/BONK_原始数据_2026-12-30_前3000.csv">原始数据 CSV</a>
+    <a class="btn ghost" href="https://solscan.io/token/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263#holders" target="_blank">Solscan 页面</a>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🎒 Backpack（BP）</h2>
+  <div class="sub">Solana · Mint: BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy · 2026-12-30 扫描 · 第1名7.5亿金库未异动（75.00%），持有人 33,052→33,062</div>
+  <div class="kpis">
+    <div class="kpi"><b>$0.6456（日 +2.29%）</b><span>价格（-2.01%）</span></div>
+    <div class="kpi"><b>$6.46 亿</b><span>市值（FDV口径）</span></div>
+    <div class="kpi"><b>33,062</b><span>持有人</span></div>
+    <div class="kpi"><b>99.53%</b><span>前1000占比</span></div>
+  </div>
+  <table>
+    <tr><th>范围</th><th>占比</th><th>第N名门槛</th></tr>
+    <tr><td>第 1 名（Squad Vault "BP Token"）</td><td>75.00%</td><td>7.5 亿枚</td></tr>
+    <tr><td>前 2 名（两个项目金库）</td><td>93.82%</td><td>约 $1.20 亿</td></tr>
+    <tr><td>前 10 名</td><td>96.35%</td><td>约 $54.4 万</td></tr>
+    <tr><td>前 100 名</td><td>98.07%</td><td>约 $4.8 万</td></tr>
+    <tr><td>前 200 名</td><td>98.57%</td><td>约 $2.3 万</td></tr>
+    <tr><td>前 500 名</td><td>99.16%</td><td>约 $7,246</td></tr>
+    <tr><td>前 1000 名</td><td>99.53%</td><td>约 $2,907</td></tr>
+    <tr><td>前 2000 名</td><td>99.79%</td><td>约 $963</td></tr>
+    <tr class="hl"><td>前 3000 名</td><td>99.90%</td><td>约 $445</td></tr>
+  </table>
+  <p class="note">解读：和 BONK 完全不同。第 1 名正好 7.5 亿枚（75%），是未释放储备——37.5% 按里程碑解锁、37.5% 上市后金库；流通量只有 2.5 亿枚，按流通量算市值约 $1.59 亿。后续扫描第一信号就是这个 7.5 亿金库动不动，动了就是解锁。</p>
+  <div class="chips" data-token="BP" data-top1000="99.53">
+    <span style="font-size:13px;color:var(--muted)">统计范围（点灰=除去该类重算）：</span><br>
+    <button class="chip" data-share="93.82">团队/项目金库</button>
+    <button class="chip" data-share="1.85">中心化交易所</button>
+    <button class="chip" data-share="0.23">DEX池子</button>
+    <button class="chip" data-share="2.15">无标签</button>
+  </div>
+  <div class="toggle-out" data-out="BP">全部涵盖：前1000名占 99.53%</div>
+<table>
+    <tr><th>分类（前100名标签口径）</th><th>占比</th><th>说明</th></tr>
+    <tr><td>团队 / 项目金库</td><td>93.82%</td><td>两个 Squad Vault，未释放储备为主</td></tr>
+    <tr><td>中心化交易所</td><td>1.85%</td><td>Backpack Exchange、MEXC</td></tr>
+    <tr><td>DEX 池子</td><td>0.23%</td><td>Meteora、Raydium 池子</td></tr>
+    <tr><td>无标签（前100内）</td><td>2.15%</td><td>89个地址</td></tr>
+    <tr class="hl"><td>除去团队后，前1000占比</td><td>92.35%</td><td>分母为除团队外的供应量（约6,178万枚）</td></tr>
+    <tr><td>除去团队后，前100占比</td><td>68.77%</td><td>流通盘内部依然集中</td></tr>
+  </table>
+  <div class="btns">
+    <a class="btn primary" href="持仓扫描数据/BP持仓扫描_2026-12-30.xlsx">打开今日 Excel</a>
+    <a class="btn ghost" href="持仓扫描数据/BP_原始数据_2026-12-30_前3000.csv">原始数据 CSV</a>
+    <a class="btn ghost" href="https://solscan.io/token/BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy#holders" target="_blank">Solscan 页面</a>
+  </div>
+</section>
+
+
+<section class="card"><h2>◎ Solana（SOL）</h2>
+<div class="sub">验证者质押口径 · 2026-12-30 · 674个验证者，质押占供应65.02%（与昨日基本不变）· 价格 $59.45（日 -0.75%）</div>
+<table><tr><th>范围</th><th>占比</th></tr>
+<tr><td>前10名验证者</td><td>16.48%</td></tr><tr><td>前100名</td><td>48.40%</td></tr>
+<tr><td>前200名</td><td>56.50%</td></tr><tr class="hl"><td>前500名</td><td>64.04%</td></tr></table>
+<p class="note">不含未质押钱包/交易所原生SOL。账户口径（Solscan前4040）今日源站stake_values口径变化、第1名占比大降，疑非真实抛售，勿与验证者口径相加。</p>
+<div class="btns"><a class="btn primary" href="持仓扫描数据/SOL持仓扫描_2026-12-30.xlsx">打开今日 Excel</a>
+<a class="btn ghost" href="持仓扫描数据/SOL_验证者质押_2026-12-30_全674.csv">验证者CSV</a>
+<a class="btn ghost" href="持仓扫描数据/SOL_账户口径_2026-12-30_前4040.csv">账户口径CSV</a></div></section>
+
+<section class="card"><h2>Ξ Ethereum（ETH）</h2>
+<div class="sub">Etherscan Top Accounts 前10000 · 2026-12-30 · 除Beacon口径 · 价格 $1,540.58（日 -1.22%）</div>
+<table><tr><th>范围（除Beacon）</th><th>占比</th></tr>
+<tr><td>前10名</td><td>8.54%</td></tr><tr><td>前100名</td><td>17.33%</td></tr>
+<tr><td>前500名</td><td>29.14%</td></tr><tr class="hl"><td>前1000名</td><td>34.38%（日 +0.01pp）</td></tr>
+<tr><td>前10000名</td><td>48.35%</td></tr></table>
+<p class="note">第1名Beacon存款合约为累计质押存款毛额、与质押服务商重复计数，含它前1000约112.17%，不要作主数字。前100内交易所占7.88%（日 +0.01pp）。</p>
+<div class="btns"><a class="btn primary" href="持仓扫描数据/ETH持仓扫描_2026-12-30.xlsx">打开今日 Excel</a>
+<a class="btn ghost" href="持仓扫描数据/ETH_原始数据_2026-12-30_前10000.csv">原始数据 CSV</a></div></section>
+
+<section class="card">
+  <h2>变化对比（日 / 周 / 月 / 季）</h2>
+  <table>
+    <tr><th>周期</th><th>状态</th><th>说明</th></tr>
+    <tr><td>日变化</td><td>已出首期</td><td>2026-12-30 vs 12-29：四币集中度基本平稳，BP金库未动；SOL账户口径源站异常见上。详细报告在聊天里。</td></tr>
+    <tr><td>周变化</td><td>积累中</td><td>满7天后（约2027-01-05）开始出周对比</td></tr>
+    <tr><td>月变化</td><td>积累中</td><td>满30天后开始出月对比</td></tr>
+    <tr><td>季变化</td><td>积累中</td><td>满90天后开始出季对比</td></tr>
+  </table>
+  <p class="note">每天上午约9:47自动扫描 BONK、BP、SOL、ETH：价格、持有人、前10/100/200/500/1000（BP含前3000）占比、交易所/DEX/团队分类、除团队占比、新进与退出前1000、增减仓最大地址。等不及就点上方「立即扫描」按钮，把指令发给 Muse。</p>
+</section>
+
+<section class="card">
+  <h2>怎么用</h2>
+  <p class="note">
+    · 桌面上就两个东西：这个入口页 +「持仓扫描数据」文件夹，所有 Excel 和原始 CSV 都在文件夹里。<br>
+    · 每天上午约9点自动扫一期，新 Excel 进文件夹、入口页数字和变化区同步更新，对比报告发到聊天里。<br>
+    · 想扫新代币，把 Solscan 链接发给 Muse 即可，会按同一口径加进这里。
+  </p>
+</section>
+
+</main>
+<footer>数据源：Solana RPC / Stakewiz / Etherscan Top Accounts· 占比 = 持仓数量 ÷ 总供应量 · 本页由 Muse 维护</footer>
+<script>
+document.querySelectorAll('.chips').forEach(function(box){
+  var top=parseFloat(box.dataset.top1000), out=document.querySelector('[data-out="'+box.dataset.token+'"]');
+  box.querySelectorAll('.chip').forEach(function(ch){
+    ch.onclick=function(){
+      ch.classList.toggle('off');
+      var excl=0,names=[];
+      box.querySelectorAll('.chip.off').forEach(function(o){excl+=parseFloat(o.dataset.share);names.push(o.textContent);});
+      if(excl===0){out.textContent='全部涵盖：前1000名占 '+top.toFixed(2)+'%';}
+      else{
+        var remain=(top-excl)/(100-excl)*100;
+        out.textContent='已除去 '+names.join('、')+'（合计 '+excl.toFixed(2)+'%）：剩余口径下前1000名占 '+remain.toFixed(2)+'%（分类按前100名标签口径）';
+      }
+    };
+  });
+});
+</script>
+</body>
+</html>
