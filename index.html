@@ -34,7 +34,7 @@
 <body>
 <header>
   <h1>🐋 Token Holder Scan · 代币持仓扫描</h1>
-  <p>追踪 BTC / ETH / SOL / HYPE / ZEC 大户持仓集中度与巨鲸异动 · 每天更新 · 最近更新：2026-12-30</p>
+  <p>追踪 BTC / ETH / SOL / HYPE / ZEC 大户持仓集中度与巨鲸异动 · 每天更新 · 最近更新：2026-12-31</p>
   <p style="font-size:13px;opacity:.85">作者 Edison · X <a href="https://x.com/Edison_xchd" target="_blank" style="color:#ffd9a8">@Edison_xchd</a></p>
 </header>
 <main>
@@ -51,31 +51,32 @@
 </nav>
 <section class="card" id="whale">
   <h2>🐋 巨鲸异动提醒（Whale Alerts）</h2>
-  <p>对比最近两次扫描（2026-12-29 → 2026-12-30），大户地址持仓变化最大的前几名。SOL 验证者质押本期无明显异动。</p>
+  <p>对比最近两次扫描（2026-12-30 → 2026-12-31），大户地址持仓变化最大的前几名。</p>
   <table style="width:100%;border-collapse:collapse;font-size:14px">
     <tr style="text-align:left;border-bottom:2px solid #dde3ec"><th>资产</th><th>地址 / 标签</th><th>方向</th><th>变化量</th><th>变化幅度</th></tr>
-<tr><td>ETH</td><td>eToro 4</td><td>🔴 减仓</td><td>-41.9K</td><td>-91.75%</td></tr>
-<tr><td>ETH</td><td>Base: Base Portal</td><td>🔴 减仓</td><td>-33.3K</td><td>-3.97%</td></tr>
-<tr><td>ETH</td><td>Lido: Withdrawal Queue</td><td>🟢 增仓</td><td>+27.1K</td><td>+119.0%</td></tr>
-<tr><td>ETH</td><td>Kraken: Cold Wallet 4</td><td>🟢 增仓</td><td>+24.2K</td><td>+8.28%</td></tr>
-<tr><td>ETH</td><td>Wrapped Ether</td><td>🟢 增仓</td><td>+23.6K</td><td>+1.06%</td></tr>
+<tr><td>SOL</td><td>Hive Validator（验证者质押）</td><td>🟢 增仓</td><td>+269.7K SOL</td><td>—</td></tr>
+<tr><td>ETH</td><td>Kraken: Cold Wallet 3</td><td>🟢 增仓</td><td>+127.0K ETH</td><td>—</td></tr>
+<tr><td>ETH</td><td>Kraken 245</td><td>🔴 减仓</td><td>-124.0K ETH</td><td>—</td></tr>
+<tr><td>ETH</td><td>无标签地址 0x7D9557…</td><td>🟢 增仓</td><td>+73.3K ETH</td><td>—</td></tr>
+<tr><td>ETH</td><td>Kraken: Hot Wallet 2</td><td>🔴 减仓</td><td>-59.4K ETH</td><td>—</td></tr>
+<tr><td>SOL</td><td>Jupiter（验证者质押）</td><td>🔴 减仓</td><td>-143.7K SOL</td><td>—</td></tr>
   </table>
   <p style="color:#5b6575;font-size:13px">口径：同一地址两次扫描持仓差额，按变化量绝对值排序；交易所/协议地址变化可能来自用户存取款，不等于买卖信号。</p>
 </section>
 <section class="card" id="flows">
   <h2>🚨 大额转账与交易所资金流</h2>
-  <div class="sub">2026-12-30 链上日报口径（北京时间，更新于 16:47，持续更新中）· 数据源 Coinpred / Whale Alert</div>
+  <div class="sub">2026-12-31 链上日报口径（北京时间，更新于 16:54，持续更新中）· 数据源 Coinpred / Whale Alert</div>
   <table>
     <tr><th>资产</th><th>交易所净流向</th><th>解读</th></tr>
-    <tr><td>BTC</td><td>净流出 $76.1M（充 $23.9M · 提 $100.0M）</td><td>提币明显多于充值，抛压偏低</td></tr>
-    <tr><td>ETH</td><td>净流入 $58.0M（充 $107M · 提 $49.0M）</td><td>大额充值偏多，留意抛压</td></tr>
-    <tr><td>稳定币</td><td>净流入 $434M（充 $1.28B · 提 $847M）</td><td>资金流入交易所待命</td></tr>
+    <tr><td>BTC</td><td>净流入 $15.7M（充 $62.5M · 提 $46.9M）</td><td>小幅净流入交易所</td></tr>
+    <tr><td>ETH</td><td>净流出 $11.2M（充 $291M · 提 $303M）</td><td>进出大体平衡，略偏提币</td></tr>
+    <tr><td>稳定币</td><td>净流入 $44.7M（充 $985M · 提 $941M）</td><td>资金流入交易所待命</td></tr>
   </table>
-  <p class="note">今日大额事件（下午更新）：最大一笔为 09:47 的 8,714 BTC（约 $4.20 亿）未知钱包之间转移；其后 3,554 BTC（约 $1.71 亿）、3,542 BTC（约 $1.71 亿）均为未知钱包之间转移，Tether Treasury 向 Bitfinex 充值 160,000,000 USDT（约 $1.60 亿），另有 3,246 BTC（约 $1.55 亿）未知钱包之间转移、2,830 BTC（约 $1.36 亿）自 Coinbase Institutional 转出至未知钱包。交易所净流入通常被解读为准备卖出或补保证金，净流出为移往自托管，不等于买卖信号。</p>
+  <p class="note">今日大额事件（下午更新）：最大几笔仍为 11,178 cbBTC（约 $5.75 亿）未知地址之间转移（两笔同额）、276,299,180 USDC（约 $2.76 亿）转移、4,862 BTC（约 $2.35 亿）未知钱包之间转移；下午新增 15:29 的 2,150 BTC（约 $1.10 亿）未知钱包之间转移、15:21 的 42,000 ETH（约 $6,894 万）转入 Bitfinex。交易所净流入通常被解读为准备卖出或补保证金，净流出为移往自托管，净流入不等于卖出信号。</p>
 </section>
 <section class="card" id="btc">
   <h2>₿ Bitcoin（BTC）</h2>
-  <div class="sub">价格约 $48,055 · 已挖出 20,126,968 BTC · 数据源 BitInfoCharts（2026-12-30）</div>
+  <div class="sub">价格约 $50,959 · 已挖出约 20,132,232 BTC · 数据源 BitInfoCharts（2026-12-31，前10/100/1000/10000占比与昨日相同）</div>
   <table>
     <tr><th>范围</th><th>占供应量</th></tr>
     <tr><td>前10名地址</td><td>4.90%</td></tr>
@@ -86,33 +87,33 @@
   <p class="note">最大单地址为 Bitfinex 冷钱包 157,010 BTC（0.78%），其次 Robinhood 冷钱包 140,850 BTC（0.70%）、Tether 96,932 BTC（0.48%）。BTC 地址口径下集中度远低于其他资产，机构与 ETF 持仓分散在多个托管地址中。</p>
 </section>
 <section class="card" id="eth"><h2>Ξ Ethereum（ETH）</h2>
-<div class="sub">Etherscan Top Accounts 前10000 · 2026-12-30 · 除Beacon口径 · 价格 $1,540.58（日 -1.22%）</div>
+<div class="sub">Etherscan Top Accounts 前10000 · 2026-12-31 · 除Beacon口径 · 价格 $1,645.80（日 +6.55%）</div>
 <table><tr><th>范围（除Beacon）</th><th>占比</th></tr>
-<tr><td>前10名</td><td>8.54%</td></tr><tr><td>前100名</td><td>17.33%</td></tr>
-<tr><td>前500名</td><td>29.14%</td></tr><tr class="hl"><td>前1000名</td><td>34.38%（日 +0.01pp）</td></tr>
-<tr><td>前10000名</td><td>48.35%</td></tr></table>
-<p class="note">第1名Beacon存款合约为累计质押存款毛额、与质押服务商重复计数，含它前1000约112.17%，不要作主数字。前100内交易所占7.88%（日 +0.01pp）。</p>
+<tr><td>前10名</td><td>8.49%</td></tr><tr><td>前100名</td><td>17.31%</td></tr>
+<tr><td>前500名</td><td>29.08%</td></tr><tr class="hl"><td>前1000名</td><td>34.34%（日 -0.04pp）</td></tr>
+<tr><td>前10000名</td><td>48.39%</td></tr></table>
+<p class="note">第1名Beacon存款合约为累计质押存款毛额、与质押服务商重复计数，含它前1000约112.2%，不要作主数字。前100内交易所占7.84%（日 -0.06pp）。</p>
 </section>
 <section class="card" id="sol"><h2>◎ Solana（SOL）</h2>
-<div class="sub">验证者质押口径 · 2026-12-30 · 674个验证者，质押占供应65.02%（与昨日基本不变）· 价格 $59.45（日 -0.75%）</div>
+<div class="sub">验证者质押口径 · 2026-12-31 · 674个验证者，质押占供应65.15%（日 +0.13pp）· 价格 $61.21（日 +3.05%）</div>
 <table><tr><th>范围</th><th>占比</th></tr>
-<tr><td>前10名验证者</td><td>16.48%</td></tr><tr><td>前100名</td><td>48.40%</td></tr>
-<tr><td>前200名</td><td>56.50%</td></tr><tr class="hl"><td>前500名</td><td>64.04%</td></tr></table>
-<p class="note">不含未质押钱包/交易所原生SOL。账户口径（Solscan前4040）今日源站stake_values口径变化、第1名占比大降，疑非真实抛售，勿与验证者口径相加。</p>
+<tr><td>前10名验证者</td><td>16.46%</td></tr><tr><td>前100名</td><td>48.42%</td></tr>
+<tr><td>前200名</td><td>56.54%</td></tr><tr class="hl"><td>前500名</td><td>64.13%</td></tr></table>
+<p class="note">不含未质押钱包/交易所原生SOL。账户口径（Solscan前4040）与验证者口径质押部分重复，勿相加。</p>
 </section>
 <section class="card" id="hype">
   <h2>💧 Hyperliquid（HYPE）</h2>
-  <div class="sub">持有人 276,117 · 总供应约 998.5M HYPE · 数据源 Hypurrscan API 前10000名实扫（2026-12-30）</div>
+  <div class="sub">持有人 276,232 · 总供应约 998.5M HYPE · 数据源 Hypurrscan API 前10000名实扫（2026-12-31）· 价格 $68.66</div>
   <table>
     <tr><th>范围</th><th>占供应量</th></tr>
-    <tr><td>前10名地址</td><td>11.02%</td></tr>
-    <tr><td>前100名地址</td><td>11.88%</td></tr>
-    <tr><td>前500名地址</td><td>12.49%</td></tr>
-    <tr><td>前1,000名地址</td><td>12.71%</td></tr>
-    <tr><td>前5,000名地址</td><td>13.09%</td></tr>
-    <tr class="hl"><td>前10,000名地址</td><td>13.18%</td></tr>
+    <tr><td>前10名地址</td><td>11.03%</td></tr>
+    <tr><td>前100名地址</td><td>11.89%</td></tr>
+    <tr><td>前500名地址</td><td>12.50%</td></tr>
+    <tr><td>前1,000名地址</td><td>12.73%</td></tr>
+    <tr><td>前5,000名地址</td><td>13.10%</td></tr>
+    <tr class="hl"><td>前10,000名地址</td><td>13.19%</td></tr>
   </table>
-  <p class="note">最大两个地址为系统地址 54.40M HYPE（5.45%）与 Assistance Fund 回购地址 50.62M HYPE（5.07%），其余地址均在 0.11% 以下；前100名之后占比增长很慢，说明现货筹码相当分散。注：现货地址口径不含大部分质押 HYPE，团队/基金会解锁部分不在此列。</p>
+  <p class="note">最大两个地址为系统地址 54.56M HYPE（5.46%）与 Assistance Fund 回购地址 50.65M HYPE（5.07%），其余地址均在 0.11% 以下；前100名之后占比增长很慢，说明现货筹码相当分散。注：现货地址口径不含大部分质押 HYPE，团队/基金会解锁部分不在此列。</p>
 </section>
 <section class="card" id="zec">
   <h2>🛡 Zcash（ZEC）</h2>
@@ -135,7 +136,7 @@
   <h2>变化对比（日 / 周 / 月 / 季）</h2>
   <table>
     <tr><th>周期</th><th>状态</th><th>说明</th></tr>
-    <tr><td>日变化</td><td>已出首期</td><td>2026-12-30 vs 12-29：集中度基本平稳。</td></tr>
+    <tr><td>日变化</td><td>已出首期</td><td>2026-12-31 vs 12-30：集中度基本平稳，ETH 交易所余额小幅下降、SOL 质押率小幅上升。</td></tr>
     <tr><td>周变化</td><td>积累中</td><td>满7天后（约2027-01-05）开始出周对比</td></tr>
     <tr><td>月变化</td><td>积累中</td><td>满30天后开始出月对比</td></tr>
     <tr><td>季变化</td><td>积累中</td><td>满90天后开始出季对比</td></tr>
@@ -173,28 +174,28 @@ document.querySelectorAll('.chips').forEach(function(box){
 </script>
 <script>
 var _dict={
-"对比最近两次扫描（2026-12-29 → 2026-12-30），大户地址持仓变化最大的前几名。SOL 验证者质押本期无明显异动。":"Largest holder-balance changes between the two most recent scans (2026-12-29 → 2026-12-30). No notable movement in SOL validator stake this period.",
+"对比最近两次扫描（2026-12-30 → 2026-12-31），大户地址持仓变化最大的前几名。":"Largest holder-balance changes between the two most recent scans (2026-12-29 → 2026-12-30). No notable movement in SOL validator stake this period.",
 "口径：同一地址两次扫描持仓差额，按变化量绝对值排序；交易所/协议地址变化可能来自用户存取款，不等于买卖信号。":"Method: balance change per address between scans, ranked by absolute size. Exchange/protocol address changes may reflect user deposits or withdrawals, not buy/sell signals.",
-"2026-12-30 链上日报口径（北京时间，更新于 16:47，持续更新中）· 数据源 Coinpred / Whale Alert":"2026-12-30 on-chain daily report (Beijing time, updated 16:47) · Sources: Coinpred / Whale Alert",
-"净流出 $76.1M（充 $23.9M · 提 $100.0M）":"Net outflow $76.1M (in $23.9M · out $100.0M)",
-"提币明显多于充值，抛压偏低":"Withdrawals clearly exceed deposits; low sell pressure",
-"净流入 $58.0M（充 $107M · 提 $49.0M）":"Net inflow $58.0M (in $107M · out $49.0M)",
-"大额充值偏多，留意抛压":"Large deposits elevated; watch sell pressure",
+"2026-12-31 链上日报口径（北京时间，更新于 16:54，持续更新中）· 数据源 Coinpred / Whale Alert":"2026-12-31 on-chain daily report (Beijing time, updated 16:54, still updating) · Sources: Coinpred / Whale Alert",
+"净流入 $15.7M（充 $62.5M · 提 $46.9M）":"Net inflow $15.7M (in $62.5M · out $46.9M)",
+"小幅净流入交易所":"Small net inflow to exchanges",
+"净流出 $11.2M（充 $291M · 提 $303M）":"Net outflow $11.2M (in $291M · out $303M)",
+"进出大体平衡，略偏提币":"Roughly balanced, slightly withdrawal-leaning",
 "稳定币":"Stablecoins",
-"净流入 $434M（充 $1.28B · 提 $847M）":"Net inflow $434M (in $1.28B · out $847M)",
+"净流入 $44.7M（充 $985M · 提 $941M）":"Net inflow $44.7M (in $985M · out $941M)",
 "资金流入交易所待命":"Capital flowing into exchanges, on standby",
-"今日大额事件（下午更新）：最大一笔为 09:47 的 8,714 BTC（约 $4.20 亿）未知钱包之间转移；其后 3,554 BTC（约 $1.71 亿）、3,542 BTC（约 $1.71 亿）均为未知钱包之间转移，Tether Treasury 向 Bitfinex 充值 160,000,000 USDT（约 $1.60 亿），另有 3,246 BTC（约 $1.55 亿）未知钱包之间转移、2,830 BTC（约 $1.36 亿）自 Coinbase Institutional 转出至未知钱包。交易所净流入通常被解读为准备卖出或补保证金，净流出为移往自托管，不等于买卖信号。":"Today's large events (afternoon update): the largest was 8,714 BTC (~$420M) between unknown wallets at 09:47; then 3,554 BTC (~$171M) and 3,542 BTC (~$171M), also between unknown wallets; Tether Treasury deposited 160,000,000 USDT (~$160M) to Bitfinex; plus 3,246 BTC (~$155M) between unknown wallets and 2,830 BTC (~$136M) from Coinbase Institutional to an unknown wallet. Exchange net inflows are usually read as preparing to sell or add margin, net outflows as moving to self-custody; neither is a buy/sell signal.",
-"价格约 $48,055 · 已挖出 20,126,968 BTC · 数据源 BitInfoCharts（2026-12-30）":"Price ~$48,055 · 20,126,968 BTC mined · Source: BitInfoCharts (2026-12-30)",
+"今日大额事件（下午更新）：最大几笔仍为 11,178 cbBTC（约 $5.75 亿）未知地址之间转移（两笔同额）、276,299,180 USDC（约 $2.76 亿）转移、4,862 BTC（约 $2.35 亿）未知钱包之间转移；下午新增 15:29 的 2,150 BTC（约 $1.10 亿）未知钱包之间转移、15:21 的 42,000 ETH（约 $6,894 万）转入 Bitfinex。交易所净流入通常被解读为准备卖出或补保证金，净流出为移往自托管，净流入不等于卖出信号。":"Today's large events (afternoon update): the largest remain two transfers of 11,178 cbBTC (~$575M) between unknown addresses, 276,299,180 USDC (~$276M), and 4,862 BTC (~$235M) between unknown wallets; new this afternoon: 2,150 BTC (~$110M) between unknown wallets at 15:29 and 42,000 ETH (~$68.9M) deposited to Bitfinex at 15:21. Exchange net inflows are usually read as preparing to sell or add margin, net outflows as moving to self-custody; net inflow is not a sell signal.",
+"价格约 $50,959 · 已挖出约 20,132,232 BTC · 数据源 BitInfoCharts（2026-12-31，前10/100/1000/10000占比与昨日相同）":"Price ~$48,055 · 20,126,968 BTC mined · Source: BitInfoCharts (2026-12-30)",
 "最大单地址为 Bitfinex 冷钱包 157,010 BTC（0.78%），其次 Robinhood 冷钱包 140,850 BTC（0.70%）、Tether 96,932 BTC（0.48%）。BTC 地址口径下集中度远低于其他资产，机构与 ETF 持仓分散在多个托管地址中。":"Largest single address: Bitfinex cold wallet, 157,010 BTC (0.78%), followed by Robinhood cold wallet 140,850 BTC (0.70%) and Tether 96,932 BTC (0.48%). By address, BTC concentration is far lower than the other assets; institutional and ETF holdings are spread across many custody addresses.",
-"Etherscan Top Accounts 前10000 · 2026-12-30 · 除Beacon口径 · 价格 $1,540.58（日 -1.22%）":"Etherscan Top Accounts, top 10,000 · 2026-12-30 · Excluding Beacon · Price $1,540.58 (-1.22% today)",
+"Etherscan Top Accounts 前10000 · 2026-12-31 · 除Beacon口径 · 价格 $1,645.80（日 +6.55%）":"Etherscan Top Accounts, top 10,000 · 2026-12-30 · Excluding Beacon · Price $1,540.58 (-1.22% today)",
 "范围（除Beacon）":"Range (excl. Beacon)",
 "34.38%（日 +0.01pp）":"34.38% (+0.01pp today)",
-"第1名Beacon存款合约为累计质押存款毛额、与质押服务商重复计数，含它前1000约112.17%，不要作主数字。前100内交易所占7.88%（日 +0.01pp）。":"The #1 Beacon deposit contract is gross cumulative staking deposits and double-counts staking providers; including it, the top 1,000 is ~112.17% — do not use that as the headline. Exchanges hold 7.88% within the top 100 (+0.01pp today).",
-"验证者质押口径 · 2026-12-30 · 674个验证者，质押占供应65.02%（与昨日基本不变）· 价格 $59.45（日 -0.75%）":"Validator-stake basis · 2026-12-30 · 674 validators, staked = 65.02% of supply (unchanged vs yesterday) · Price $59.45 (-0.75% today)",
+"第1名Beacon存款合约为累计质押存款毛额、与质押服务商重复计数，含它前1000约112.2%，不要作主数字。前100内交易所占7.84%（日 -0.06pp）。":"The #1 Beacon deposit contract is gross cumulative staking deposits and double-counts staking providers; including it, the top 1,000 is ~112.17% — do not use that as the headline. Exchanges hold 7.88% within the top 100 (+0.01pp today).",
+"验证者质押口径 · 2026-12-31 · 674个验证者，质押占供应65.15%（日 +0.13pp）· 价格 $61.21（日 +3.05%）":"Validator-stake basis · 2026-12-30 · 674 validators, staked = 65.02% of supply (unchanged vs yesterday) · Price $59.45 (-0.75% today)",
 "前10名验证者":"Top 10 validators",
-"不含未质押钱包/交易所原生SOL。账户口径（Solscan前4040）今日源站stake_values口径变化、第1名占比大降，疑非真实抛售，勿与验证者口径相加。":"Excludes unstaked wallets and exchange-held native SOL. On the account basis (Solscan top 4,040), the source's stake_values methodology changed today and the #1 share dropped sharply — likely not real selling. Do not add the two bases together.",
-"持有人 276,117 · 总供应约 998.5M HYPE · 数据源 Hypurrscan API 前10000名实扫（2026-12-30）":"276,117 holders · Total supply ~998.5M HYPE · Source: Hypurrscan API, top 10,000 actually scanned (2026-12-30)",
-"最大两个地址为系统地址 54.40M HYPE（5.45%）与 Assistance Fund 回购地址 50.62M HYPE（5.07%），其余地址均在 0.11% 以下；前100名之后占比增长很慢，说明现货筹码相当分散。注：现货地址口径不含大部分质押 HYPE，团队/基金会解锁部分不在此列。":"The two largest addresses are a system address with 54.40M HYPE (5.45%) and the Assistance Fund buyback address with 50.62M HYPE (5.07%); every other address is below 0.11%. Share grows very slowly beyond the top 100, so spot holdings are quite dispersed. Note: the spot-address basis excludes most staked HYPE and team/foundation unlocks.",
+"不含未质押钱包/交易所原生SOL。账户口径（Solscan前4040）与验证者口径质押部分重复，勿相加。":"Excludes unstaked wallets and exchange-held native SOL. On the account basis (Solscan top 4,040), the source's stake_values methodology changed today and the #1 share dropped sharply — likely not real selling. Do not add the two bases together.",
+"持有人 276,232 · 总供应约 998.5M HYPE · 数据源 Hypurrscan API 前10000名实扫（2026-12-31）· 价格 $68.66":"276,117 holders · Total supply ~998.5M HYPE · Source: Hypurrscan API, top 10,000 actually scanned (2026-12-30)",
+"最大两个地址为系统地址 54.56M HYPE（5.46%）与 Assistance Fund 回购地址 50.65M HYPE（5.07%），其余地址均在 0.11% 以下；前100名之后占比增长很慢，说明现货筹码相当分散。注：现货地址口径不含大部分质押 HYPE，团队/基金会解锁部分不在此列。":"The two largest addresses are a system address with 54.40M HYPE (5.45%) and the Assistance Fund buyback address with 50.62M HYPE (5.07%); every other address is below 0.11%. Share grows very slowly beyond the top 100, so spot holdings are quite dispersed. Note: the spot-address basis excludes most staked HYPE and team/foundation unlocks.",
 "这部分数据不对外公开，输入密码查看。":"This data is not public. Enter the password to view.",
 "变化对比（日 / 周 / 月 / 季）":"Change Comparison (Daily / Weekly / Monthly / Quarterly)",
 "周期":"Period",
@@ -202,7 +203,7 @@ var _dict={
 "说明":"Notes",
 "日变化":"Daily",
 "已出首期":"First edition out",
-"2026-12-30 vs 12-29：集中度基本平稳。":"2026-12-30 vs 12-29: concentration broadly stable.",
+"2026-12-31 vs 12-30：集中度基本平稳，ETH 交易所余额小幅下降、SOL 质押率小幅上升。":"2026-12-30 vs 12-29: concentration broadly stable.",
 "周变化":"Weekly",
 "月变化":"Monthly",
 "季变化":"Quarterly",
