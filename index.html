@@ -40,7 +40,16 @@
 <main>
 <div style="text-align:right;margin:8px 0"><button id="langBtn" onclick="toggleLang()" style="padding:6px 14px;border-radius:999px;border:1px solid #c9d4e5;background:#fff;cursor:pointer;font-size:14px">EN</button></div>
 
-<section class="card">
+<nav style="position:sticky;top:0;z-index:10;background:#fff;padding:10px 4px;display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid #e5e9f2">
+<a href="#whale" style="padding:6px 12px;border:1px solid #c9d4e5;border-radius:999px;text-decoration:none;color:#1f3864;font-size:14px">🐋 巨鲸异动</a>
+<a href="#flows" style="padding:6px 12px;border:1px solid #c9d4e5;border-radius:999px;text-decoration:none;color:#1f3864;font-size:14px">🚨 资金流</a>
+<a href="#btc" style="padding:6px 12px;border:1px solid #c9d4e5;border-radius:999px;text-decoration:none;color:#1f3864;font-size:14px">₿ BTC</a>
+<a href="#eth" style="padding:6px 12px;border:1px solid #c9d4e5;border-radius:999px;text-decoration:none;color:#1f3864;font-size:14px">Ξ ETH</a>
+<a href="#sol" style="padding:6px 12px;border:1px solid #c9d4e5;border-radius:999px;text-decoration:none;color:#1f3864;font-size:14px">◎ SOL</a>
+<a href="#hype" style="padding:6px 12px;border:1px solid #c9d4e5;border-radius:999px;text-decoration:none;color:#1f3864;font-size:14px">💧 HYPE</a>
+<a href="#zec" style="padding:6px 12px;border:1px solid #c9d4e5;border-radius:999px;text-decoration:none;color:#1f3864;font-size:14px">🛡 ZEC</a>
+</nav>
+<section class="card" id="whale">
   <h2>🐋 巨鲸异动提醒（Whale Alerts）</h2>
   <p>对比最近两次扫描（2026-12-29 → 2026-12-30），大户地址持仓变化最大的前几名。SOL 验证者质押本期无明显异动。</p>
   <table style="width:100%;border-collapse:collapse;font-size:14px">
@@ -53,7 +62,7 @@
   </table>
   <p style="color:#5b6575;font-size:13px">口径：同一地址两次扫描持仓差额，按变化量绝对值排序；交易所/协议地址变化可能来自用户存取款，不等于买卖信号。</p>
 </section>
-<section class="card">
+<section class="card" id="flows">
   <h2>🚨 大额转账与交易所资金流</h2>
   <div class="sub">2026-12-30 链上日报口径（北京时间，更新于 16:47，持续更新中）· 数据源 Coinpred / Whale Alert</div>
   <table>
@@ -64,7 +73,7 @@
   </table>
   <p class="note">今日大额事件（下午更新）：最大一笔为 09:47 的 8,714 BTC（约 $4.20 亿）未知钱包之间转移；其后 3,554 BTC（约 $1.71 亿）、3,542 BTC（约 $1.71 亿）均为未知钱包之间转移，Tether Treasury 向 Bitfinex 充值 160,000,000 USDT（约 $1.60 亿），另有 3,246 BTC（约 $1.55 亿）未知钱包之间转移、2,830 BTC（约 $1.36 亿）自 Coinbase Institutional 转出至未知钱包。交易所净流入通常被解读为准备卖出或补保证金，净流出为移往自托管，不等于买卖信号。</p>
 </section>
-<section class="card">
+<section class="card" id="btc">
   <h2>₿ Bitcoin（BTC）</h2>
   <div class="sub">价格约 $48,055 · 已挖出 20,126,968 BTC · 数据源 BitInfoCharts（2026-12-30）</div>
   <table>
@@ -76,7 +85,7 @@
   </table>
   <p class="note">最大单地址为 Bitfinex 冷钱包 157,010 BTC（0.78%），其次 Robinhood 冷钱包 140,850 BTC（0.70%）、Tether 96,932 BTC（0.48%）。BTC 地址口径下集中度远低于其他资产，机构与 ETF 持仓分散在多个托管地址中。</p>
 </section>
-<section class="card"><h2>Ξ Ethereum（ETH）</h2>
+<section class="card" id="eth"><h2>Ξ Ethereum（ETH）</h2>
 <div class="sub">Etherscan Top Accounts 前10000 · 2026-12-30 · 除Beacon口径 · 价格 $1,540.58（日 -1.22%）</div>
 <table><tr><th>范围（除Beacon）</th><th>占比</th></tr>
 <tr><td>前10名</td><td>8.54%</td></tr><tr><td>前100名</td><td>17.33%</td></tr>
@@ -84,14 +93,14 @@
 <tr><td>前10000名</td><td>48.35%</td></tr></table>
 <p class="note">第1名Beacon存款合约为累计质押存款毛额、与质押服务商重复计数，含它前1000约112.17%，不要作主数字。前100内交易所占7.88%（日 +0.01pp）。</p>
 </section>
-<section class="card"><h2>◎ Solana（SOL）</h2>
+<section class="card" id="sol"><h2>◎ Solana（SOL）</h2>
 <div class="sub">验证者质押口径 · 2026-12-30 · 674个验证者，质押占供应65.02%（与昨日基本不变）· 价格 $59.45（日 -0.75%）</div>
 <table><tr><th>范围</th><th>占比</th></tr>
 <tr><td>前10名验证者</td><td>16.48%</td></tr><tr><td>前100名</td><td>48.40%</td></tr>
 <tr><td>前200名</td><td>56.50%</td></tr><tr class="hl"><td>前500名</td><td>64.04%</td></tr></table>
 <p class="note">不含未质押钱包/交易所原生SOL。账户口径（Solscan前4040）今日源站stake_values口径变化、第1名占比大降，疑非真实抛售，勿与验证者口径相加。</p>
 </section>
-<section class="card">
+<section class="card" id="hype">
   <h2>💧 Hyperliquid（HYPE）</h2>
   <div class="sub">持有人 276,117 · 总供应约 998.5M HYPE · 数据源 Hypurrscan API 前10000名实扫（2026-12-30）</div>
   <table>
@@ -105,7 +114,7 @@
   </table>
   <p class="note">最大两个地址为系统地址 54.40M HYPE（5.45%）与 Assistance Fund 回购地址 50.62M HYPE（5.07%），其余地址均在 0.11% 以下；前100名之后占比增长很慢，说明现货筹码相当分散。注：现货地址口径不含大部分质押 HYPE，团队/基金会解锁部分不在此列。</p>
 </section>
-<section class="card">
+<section class="card" id="zec">
   <h2>🛡 Zcash（ZEC）</h2>
   <div class="sub">透明地址口径 · 已计数供应约 12.1M ZEC · 数据源 SoChain 富豪榜（2026-12-31）</div>
   <table>
@@ -122,26 +131,6 @@
 
 
 
-<section class="card" id="private-gate">
-  <h2>🔒 私人数据</h2>
-  <p>这部分数据不对外公开，输入密码查看。</p>
-  <input id="gate-pw" type="password" inputmode="numeric" placeholder="请输入密码" style="padding:8px;border:1px solid #dde3ec;border-radius:6px">
-  <button onclick="unlockPrivate()" style="padding:8px 16px;border:0;border-radius:6px;background:#1f3864;color:#fff;cursor:pointer">打开</button>
-  <p id="gate-msg" style="color:#c0392b"></p>
-</section>
-<div id="private-content"></div>
-<script>
-var _pc="PHNlY3Rpb24gY2xhc3M9ImNhcmQiPgogIDxoMj7wn5CVIEJPTkvvvIhCb25r77yJPC9oMj4KICA8ZGl2IGNsYXNzPSJzdWIiPlNvbGFuYSDCtyBNaW50OiBEZXpYQVo4ejdQbnJuUkpqejN3WEJvUmdpeENhNnhqbkI3WWFCMXBQQjI2MyDCtyAyMDI2LTEyLTMwIOaJq+aPjyDCtyDml6Xlj5jljJbvvJrliY0xMDAwIDg5LjkxJeKGkjg5LjkwJe+8iC0wLjAxcHDvvInvvIzmjIHmnInkurogMSwwMTksNTEx4oaSMSwwMTgsNzg1PC9kaXY+CiAgPGRpdiBjbGFzcz0ia3BpcyI+CiAgICA8ZGl2IGNsYXNzPSJrcGkiPjxiPiQwLjAwMDAwMTg4OO+8iOaXpSAtMC43NyXvvIk8L2I+PHNwYW4+5Lu35qC8PC9zcGFuPjwvZGl2PgogICAgPGRpdiBjbGFzcz0ia3BpIj48Yj4kMS42NiDkur88L2I+PHNwYW4+5biC5YC8PC9zcGFuPjwvZGl2PgogICAgPGRpdiBjbGFzcz0ia3BpIj48Yj4xLDAxOCw3ODU8L2I+PHNwYW4+5oyB5pyJ5Lq6PC9zcGFuPjwvZGl2PgogICAgPGRpdiBjbGFzcz0ia3BpIj48Yj44OS45MCU8L2I+PHNwYW4+5YmNMTAwMOWNoOavlDwvc3Bhbj48L2Rpdj4KICA8L2Rpdj4KICA8dGFibGU+CiAgICA8dHI+PHRoPuiMg+WbtDwvdGg+PHRoPuWNoOavlDwvdGg+PHRoPuesrE7lkI3pl6jmp5s8L3RoPjwvdHI+CiAgICA8dHI+PHRkPuWJjSAxMCDlkI08L3RkPjx0ZD40MC40NyU8L3RkPjx0ZD7nuqYgJDIwMCDkuIc8L3RkPjwvdHI+CiAgICA8dHI+PHRkPuWJjSAxMDAg5ZCNPC90ZD48dGQ+NzYuOTQlPC90ZD48dGQ+57qmICQxOS40IOS4hzwvdGQ+PC90cj4KICAgIDx0cj48dGQ+5YmNIDIwMCDlkI08L3RkPjx0ZD44My41OCU8L3RkPjx0ZD7nuqYgJDYuMSDkuIc8L3RkPjwvdHI+CiAgICA8dHI+PHRkPuWJjSA1MDAg5ZCNPC90ZD48dGQ+ODguMDUlPC90ZD48dGQ+57qmICQxLjEg5LiHPC90ZD48L3RyPgogICAgPHRyIGNsYXNzPSJobCI+PHRkPuWJjSAxMDAwIOWQjTwvdGQ+PHRkPjg5LjkyJTwvdGQ+PHRkPue6piAkNSwxMDA8L3RkPjwvdHI+CiAgPC90YWJsZT4KICA8cCBjbGFzcz0ibm90ZSI+6Kej6K+777ya5oyB5pyJ5Lq66L+H55m+5LiH77yM5L2G562556CB6auY5bqm6ZuG5Lit44CC5YmNIDEwMCDlkI3ph4zmnInmoIfnrb7nmoQgNDEg5Liq5Zyw5Z2A77yI5Lqk5piT5omAL+aJmOeuoS/ph5HlupPvvInljaAgMzEuNzMl77yM5peg5qCH562+IDU5IOS4quWNoCA0NS4yMSXvvIzmnKrnn6XlpKfmiLfmiY3mmK/kuLvopoHlj5jph4/jgILlsL7pg6jnuqYgMjI2IOS4quWcsOWdgOaMgeS7k+WHoOS5juWujOWFqOebuOWQjO+8iOWQhOe6piAkNSwxMDDvvInvvIznlpHkvLznu5/kuIDliIbphY3pkrHljIXvvIznm6/lroPku6zmmK/lkKblkIzmraXlvILliqjjgII8L3A+CiAgPGRpdiBjbGFzcz0iY2hpcHMiIGRhdGEtdG9rZW49IkJPTksiIGRhdGEtdG9wMTAwMD0iODkuOTIiPgogICAgPHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxM3B4O2NvbG9yOnZhcigtLW11dGVkKSI+57uf6K6h6IyD5Zu077yI54K554GwPemZpOWOu+ivpeexu+mHjeeul++8ie+8mjwvc3Bhbj48YnI+CiAgICA8YnV0dG9uIGNsYXNzPSJjaGlwIiBkYXRhLXNoYXJlPSIyLjk0Ij7lm6LpmJ8vREFP6YeR5bqTPC9idXR0b24+CiAgICA8YnV0dG9uIGNsYXNzPSJjaGlwIiBkYXRhLXNoYXJlPSIyNS45MyI+5Lit5b+D5YyW5Lqk5piT5omAPC9idXR0b24+CiAgICA8YnV0dG9uIGNsYXNzPSJjaGlwIiBkYXRhLXNoYXJlPSIyLjEyIj7ljY/orq4v6LSo5oq8L+i3qOmTvjwvYnV0dG9uPgogICAgPGJ1dHRvbiBjbGFzcz0iY2hpcCIgZGF0YS1zaGFyZT0iMC43NCI+5omY566hPC9idXR0b24+CiAgICA8YnV0dG9uIGNsYXNzPSJjaGlwIiBkYXRhLXNoYXJlPSI0NS4yMSI+5peg5qCH562+PC9idXR0b24+CiAgPC9kaXY+CiAgPGRpdiBjbGFzcz0idG9nZ2xlLW91dCIgZGF0YS1vdXQ9IkJPTksiPuWFqOmDqOa2teeblu+8muWJjTEwMDDlkI3ljaAgODkuOTIlPC9kaXY+Cjx0YWJsZT4KICAgIDx0cj48dGg+5YiG57G777yI5YmNMTAw5ZCN5qCH562+5Y+j5b6E77yJPC90aD48dGg+5Y2g5q+UPC90aD48dGg+6K+05piOPC90aD48L3RyPgogICAgPHRyPjx0ZD7kuK3lv4PljJbkuqTmmJPmiYA8L3RkPjx0ZD4yNS45MyU8L3RkPjx0ZD5CaW5hbmNl44CBT0tY44CBS3Jha2VuIOetiTMx5Liq5Zyw5Z2APC90ZD48L3RyPgogICAgPHRyPjx0ZD7lm6LpmJ8gLyBEQU8g6YeR5bqTPC90ZD48dGQ+Mi45NCU8L3RkPjx0ZD5CT05LRGFv44CBQk5LSyBPcGVyYXRpb25zPC90ZD48L3RyPgogICAgPHRyPjx0ZD7ljY/orq4gLyDotKjmirwgLyDot6jpk748L3RkPjx0ZD4yLjEyJTwvdGQ+PHRkPldvcm1ob2xl44CBTWFyZ2luZmnjgIFTdGFrZSBQb29s562JPC90ZD48L3RyPgogICAgPHRyPjx0ZD7miZjnrqHvvIhGaXJlYmxvY2tz77yJPC90ZD48dGQ+MC43NCU8L3RkPjx0ZD4z5Liq5Zyw5Z2APC90ZD48L3RyPgogICAgPHRyPjx0ZD7ml6DmoIfnrb7vvIjliY0xMDDlhoXvvIk8L3RkPjx0ZD40NS4yMSU8L3RkPjx0ZD41OeS4quWcsOWdgO+8jOacquefpeWkp+aItzwvdGQ+PC90cj4KICAgIDx0ciBjbGFzcz0iaGwiPjx0ZD7pmaTljrvlm6LpmJ/lkI7vvIzliY0xMDAw5Y2g5q+UPC90ZD48dGQ+ODkuNjElPC90ZD48dGQ+5YiG5q+N5Li66Zmk5Zui6Zif5aSW55qE5L6b5bqU6YePPC90ZD48L3RyPgogIDwvdGFibGU+CiAgPGRpdiBjbGFzcz0iYnRucyI+CiAgICA8YSBjbGFzcz0iYnRuIHByaW1hcnkiIGhyZWY9IuaMgeS7k+aJq+aPj+aVsOaNri9CT05L5oyB5LuT5omr5o+PXzIwMjYtMTItMzAueGxzeCI+5omT5byA5LuK5pelIEV4Y2VsPC9hPgogICAgPGEgY2xhc3M9ImJ0biBnaG9zdCIgaHJlZj0i5oyB5LuT5omr5o+P5pWw5o2uL0JPTktf5Y6f5aeL5pWw5o2uXzIwMjYtMTItMzBf5YmNMzAwMC5jc3YiPuWOn+Wni+aVsOaNriBDU1Y8L2E+CiAgICA8YSBjbGFzcz0iYnRuIGdob3N0IiBocmVmPSJodHRwczovL3NvbHNjYW4uaW8vdG9rZW4vRGV6WEFaOHo3UG5yblJKanozd1hCb1JnaXhDYTZ4am5CN1lhQjFwUEIyNjMjaG9sZGVycyIgdGFyZ2V0PSJfYmxhbmsiPlNvbHNjYW4g6aG16Z2iPC9hPgogIDwvZGl2Pgo8L3NlY3Rpb24+CjxzZWN0aW9uIGNsYXNzPSJjYXJkIj4KICA8aDI+8J+OkiBCYWNrcGFja++8iEJQ77yJPC9oMj4KICA8ZGl2IGNsYXNzPSJzdWIiPlNvbGFuYSDCtyBNaW50OiBCUHh4ZlJDWGtVVmhpZzRIUzFMaDdrWnFWNlNQSmh6ZkVrNHg2ZlZCalBDeSDCtyAyMDI2LTEyLTMwIOaJq+aPjyDCtyDnrKwx5ZCNNy415Lq/6YeR5bqT5pyq5byC5Yqo77yINzUuMDAl77yJ77yM5oyB5pyJ5Lq6IDMzLDA1MuKGkjMzLDA2MjwvZGl2PgogIDxkaXYgY2xhc3M9ImtwaXMiPgogICAgPGRpdiBjbGFzcz0ia3BpIj48Yj4kMC42NDU277yI5pelICsyLjI5Je+8iTwvYj48c3Bhbj7ku7fmoLzvvIgtMi4wMSXvvIk8L3NwYW4+PC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJrcGkiPjxiPiQ2LjQ2IOS6vzwvYj48c3Bhbj7luILlgLzvvIhGRFblj6PlvoTvvIk8L3NwYW4+PC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJrcGkiPjxiPjMzLDA2MjwvYj48c3Bhbj7mjIHmnInkuro8L3NwYW4+PC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJrcGkiPjxiPjk5LjUzJTwvYj48c3Bhbj7liY0xMDAw5Y2g5q+UPC9zcGFuPjwvZGl2PgogIDwvZGl2PgogIDx0YWJsZT4KICAgIDx0cj48dGg+6IyD5Zu0PC90aD48dGg+5Y2g5q+UPC90aD48dGg+56ysTuWQjemXqOanmzwvdGg+PC90cj4KICAgIDx0cj48dGQ+56ysIDEg5ZCN77yIU3F1YWQgVmF1bHQgIkJQIFRva2VuIu+8iTwvdGQ+PHRkPjc1LjAwJTwvdGQ+PHRkPjcuNSDkur/mnpo8L3RkPjwvdHI+CiAgICA8dHI+PHRkPuWJjSAyIOWQje+8iOS4pOS4qumhueebrumHkeW6k++8iTwvdGQ+PHRkPjkzLjgyJTwvdGQ+PHRkPue6piAkMS4yMCDkur88L3RkPjwvdHI+CiAgICA8dHI+PHRkPuWJjSAxMCDlkI08L3RkPjx0ZD45Ni4zNSU8L3RkPjx0ZD7nuqYgJDU0LjQg5LiHPC90ZD48L3RyPgogICAgPHRyPjx0ZD7liY0gMTAwIOWQjTwvdGQ+PHRkPjk4LjA3JTwvdGQ+PHRkPue6piAkNC44IOS4hzwvdGQ+PC90cj4KICAgIDx0cj48dGQ+5YmNIDIwMCDlkI08L3RkPjx0ZD45OC41NyU8L3RkPjx0ZD7nuqYgJDIuMyDkuIc8L3RkPjwvdHI+CiAgICA8dHI+PHRkPuWJjSA1MDAg5ZCNPC90ZD48dGQ+OTkuMTYlPC90ZD48dGQ+57qmICQ3LDI0NjwvdGQ+PC90cj4KICAgIDx0cj48dGQ+5YmNIDEwMDAg5ZCNPC90ZD48dGQ+OTkuNTMlPC90ZD48dGQ+57qmICQyLDkwNzwvdGQ+PC90cj4KICAgIDx0cj48dGQ+5YmNIDIwMDAg5ZCNPC90ZD48dGQ+OTkuNzklPC90ZD48dGQ+57qmICQ5NjM8L3RkPjwvdHI+CiAgICA8dHIgY2xhc3M9ImhsIj48dGQ+5YmNIDMwMDAg5ZCNPC90ZD48dGQ+OTkuOTAlPC90ZD48dGQ+57qmICQ0NDU8L3RkPjwvdHI+CiAgPC90YWJsZT4KICA8cCBjbGFzcz0ibm90ZSI+6Kej6K+777ya5ZKMIEJPTksg5a6M5YWo5LiN5ZCM44CC56ysIDEg5ZCN5q2j5aW9IDcuNSDkur/mnprvvIg3NSXvvInvvIzmmK/mnKrph4rmlL7lgqjlpIfigJTigJQzNy41JSDmjInph4znqIvnopHop6PplIHjgIEzNy41JSDkuIrluILlkI7ph5HlupPvvJvmtYHpgJrph4/lj6rmnIkgMi41IOS6v+aemu+8jOaMiea1gemAmumHj+eul+W4guWAvOe6piAkMS41OSDkur/jgILlkI7nu63miavmj4/nrKzkuIDkv6Hlj7flsLHmmK/ov5nkuKogNy41IOS6v+mHkeW6k+WKqOS4jeWKqO+8jOWKqOS6huWwseaYr+ino+mUgeOAgjwvcD4KICA8ZGl2IGNsYXNzPSJjaGlwcyIgZGF0YS10b2tlbj0iQlAiIGRhdGEtdG9wMTAwMD0iOTkuNTMiPgogICAgPHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxM3B4O2NvbG9yOnZhcigtLW11dGVkKSI+57uf6K6h6IyD5Zu077yI54K554GwPemZpOWOu+ivpeexu+mHjeeul++8ie+8mjwvc3Bhbj48YnI+CiAgICA8YnV0dG9uIGNsYXNzPSJjaGlwIiBkYXRhLXNoYXJlPSI5My44MiI+5Zui6ZifL+mhueebrumHkeW6kzwvYnV0dG9uPgogICAgPGJ1dHRvbiBjbGFzcz0iY2hpcCIgZGF0YS1zaGFyZT0iMS44NSI+5Lit5b+D5YyW5Lqk5piT5omAPC9idXR0b24+CiAgICA8YnV0dG9uIGNsYXNzPSJjaGlwIiBkYXRhLXNoYXJlPSIwLjIzIj5ERVjmsaDlrZA8L2J1dHRvbj4KICAgIDxidXR0b24gY2xhc3M9ImNoaXAiIGRhdGEtc2hhcmU9IjIuMTUiPuaXoOagh+etvjwvYnV0dG9uPgogIDwvZGl2PgogIDxkaXYgY2xhc3M9InRvZ2dsZS1vdXQiIGRhdGEtb3V0PSJCUCI+5YWo6YOo5ra155uW77ya5YmNMTAwMOWQjeWNoCA5OS41MyU8L2Rpdj4KPHRhYmxlPgogICAgPHRyPjx0aD7liIbnsbvvvIjliY0xMDDlkI3moIfnrb7lj6PlvoTvvIk8L3RoPjx0aD7ljaDmr5Q8L3RoPjx0aD7or7TmmI48L3RoPjwvdHI+CiAgICA8dHI+PHRkPuWboumYnyAvIOmhueebrumHkeW6kzwvdGQ+PHRkPjkzLjgyJTwvdGQ+PHRkPuS4pOS4qiBTcXVhZCBWYXVsdO+8jOacqumHiuaUvuWCqOWkh+S4uuS4uzwvdGQ+PC90cj4KICAgIDx0cj48dGQ+5Lit5b+D5YyW5Lqk5piT5omAPC90ZD48dGQ+MS44NSU8L3RkPjx0ZD5CYWNrcGFjayBFeGNoYW5nZeOAgU1FWEM8L3RkPjwvdHI+CiAgICA8dHI+PHRkPkRFWCDmsaDlrZA8L3RkPjx0ZD4wLjIzJTwvdGQ+PHRkPk1ldGVvcmHjgIFSYXlkaXVtIOaxoOWtkDwvdGQ+PC90cj4KICAgIDx0cj48dGQ+5peg5qCH562+77yI5YmNMTAw5YaF77yJPC90ZD48dGQ+Mi4xNSU8L3RkPjx0ZD44OeS4quWcsOWdgDwvdGQ+PC90cj4KICAgIDx0ciBjbGFzcz0iaGwiPjx0ZD7pmaTljrvlm6LpmJ/lkI7vvIzliY0xMDAw5Y2g5q+UPC90ZD48dGQ+OTIuMzUlPC90ZD48dGQ+5YiG5q+N5Li66Zmk5Zui6Zif5aSW55qE5L6b5bqU6YeP77yI57qmNiwxNzjkuIfmnprvvIk8L3RkPjwvdHI+CiAgICA8dHI+PHRkPumZpOWOu+WboumYn+WQju+8jOWJjTEwMOWNoOavlDwvdGQ+PHRkPjY4Ljc3JTwvdGQ+PHRkPua1gemAmuebmOWGhemDqOS+neeEtumbhuS4rTwvdGQ+PC90cj4KICA8L3RhYmxlPgogIDxkaXYgY2xhc3M9ImJ0bnMiPgogICAgPGEgY2xhc3M9ImJ0biBwcmltYXJ5IiBocmVmPSLmjIHku5Pmiavmj4/mlbDmja4vQlDmjIHku5Pmiavmj49fMjAyNi0xMi0zMC54bHN4Ij7miZPlvIDku4rml6UgRXhjZWw8L2E+CiAgICA8YSBjbGFzcz0iYnRuIGdob3N0IiBocmVmPSLmjIHku5Pmiavmj4/mlbDmja4vQlBf5Y6f5aeL5pWw5o2uXzIwMjYtMTItMzBf5YmNMzAwMC5jc3YiPuWOn+Wni+aVsOaNriBDU1Y8L2E+CiAgICA8YSBjbGFzcz0iYnRuIGdob3N0IiBocmVmPSJodHRwczovL3NvbHNjYW4uaW8vdG9rZW4vQlB4eGZSQ1hrVVZoaWc0SFMxTGg3a1pxVjZTUEpoemZFazR4NmZWQmpQQ3kjaG9sZGVycyIgdGFyZ2V0PSJfYmxhbmsiPlNvbHNjYW4g6aG16Z2iPC9hPgogIDwvZGl2Pgo8L3NlY3Rpb24+Cg==";
-function unlockPrivate(){
-  var pw=document.getElementById('gate-pw').value;
-  if(pw==="521"){
-    document.getElementById('private-content').innerHTML=decodeURIComponent(escape(atob(_pc)));
-    document.getElementById('private-gate').style.display='none';
-  }else{
-    document.getElementById('gate-msg').textContent='密码不对';
-  }
-}
-</script>
 <section class="card">
   <h2>变化对比（日 / 周 / 月 / 季）</h2>
   <table>
